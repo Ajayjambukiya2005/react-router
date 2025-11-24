@@ -1,0 +1,1 @@
+import{j as t,L as e}from"./index-CKPxzx1M.js";const s=()=>t.jsxs("div",{children:[t.jsx("h1",{children:"Student Page"}),t.jsx("button",{children:t.jsx(e,{to:"/",children:"Go To Home"})})]});export{s as default};

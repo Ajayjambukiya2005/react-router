@@ -1,0 +1,1 @@
+import{u as a,j as s,L as r}from"./index-CKPxzx1M.js";const t=()=>{const e=a();return s.jsxs("div",{children:[s.jsx("h1",{children:"This is UserDetails data Pages"}),s.jsxs("h3",{children:["User Id is : ",e.id," "]}),s.jsx("h4",{children:s.jsx(r,{to:"/users",children:"Back"})})]})};export{t as default};

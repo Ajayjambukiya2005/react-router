@@ -1,0 +1,1 @@
+import{j as o,L as t}from"./index-CKPxzx1M.js";const s="/react-router/assets/NotFound404-DWBssOS8.png",e=()=>o.jsxs("div",{children:[o.jsx("h1",{children:"Page NotFound ..."}),o.jsx("img",{src:s,alt:"page not found img",width:"100%",height:"1080px"}),o.jsx("br",{}),o.jsx("br",{}),o.jsx("button",{children:o.jsx(t,{to:"/",children:"Go To Home"})})]});export{e as default};
