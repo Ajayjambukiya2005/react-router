@@ -1,0 +1,47 @@
+.department-container {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.department-container h1 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.department-nav ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.department-nav li {
+  background-color: #007bff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.department-nav li:hover {
+  background-color: #0056b3;
+}
+
+.department-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.department-nav a.active {
+  border-bottom: 2px solid #fff;
+}
+
+.outlet-content {
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
